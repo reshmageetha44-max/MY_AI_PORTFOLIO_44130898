@@ -1,0 +1,32 @@
+QUIZFORGE AI - START HERE
+========================
+
+1) Extract this ZIP.
+2) Install Python 3.10 or newer.
+3) Open a terminal in this project folder.
+4) Run:
+      python -m venv .venv
+      .venv\Scripts\activate
+      pip install -r requirements.txt
+5) Copy .env.example to .env and add your Groq key:
+      GROQ_API_KEY=your_groq_api_key
+6) Start the app:
+      streamlit run app.py
+
+The app opens in your browser.
+
+IMPORTANT
+- Never upload .env or your API key to GitHub.
+- For Streamlit Community Cloud, add GROQ_API_KEY under App Settings > Secrets.
+- Live Groq generation requires a valid API key and internet access.
+- Offline tests do not require a Groq key:
+      python -m unittest discover -s tests -v
+
+UI UPGRADE
+- Dashboard, Question bank, Generate MCQs, Practice quiz, Analytics & exports.
+- Dark navy-blue theme with cyan, blue, teal and purple accents.
+- Performance and dataset charts.
+- MCQ, student sheet, dataset, rejection and performance CSV exports.
+
+The bundled sample dataset is synthetic. Review generated questions before using them
+for formal examinations.

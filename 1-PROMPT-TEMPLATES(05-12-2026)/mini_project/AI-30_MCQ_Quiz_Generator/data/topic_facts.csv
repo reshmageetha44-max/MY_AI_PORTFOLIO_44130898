@@ -1,0 +1,106 @@
+fact_id,subject,topic,fact,difficulty
+F001,DBMS,Normalization,Normalization is the process of organizing a database to reduce data redundancy and improve data integrity.,Easy
+F002,DBMS,Normalization,A table is in First Normal Form (1NF) if every column contains only atomic (indivisible) values.,Easy
+F003,DBMS,Normalization,A table is in Third Normal Form (3NF) if it is in 2NF and has no transitive dependency of a non-prime attribute on the primary key.,Hard
+F004,DBMS,Normalization,"Boyce-Codd Normal Form (BCNF) requires that for every non-trivial functional dependency X -> Y, X must be a superkey.",Hard
+F005,DBMS,Keys,A primary key uniquely identifies each row in a table and cannot contain NULL values.,Easy
+F006,DBMS,Keys,A foreign key is a column that refers to the primary key of another table to enforce referential integrity.,Easy
+F007,DBMS,Keys,A candidate key is a minimal set of attributes that can uniquely identify a row in a table.,Medium
+F008,DBMS,Transactions,"The ACID properties of a transaction are Atomicity, Consistency, Isolation and Durability.",Easy
+F009,DBMS,Transactions,Atomicity ensures that a transaction is executed completely or not at all.,Medium
+F010,DBMS,Transactions,A dirty read occurs when a transaction reads data that has been modified by another transaction but not yet committed.,Hard
+F011,DBMS,SQL,The GROUP BY clause groups rows that have the same values in specified columns so that aggregate functions can be applied to each group.,Medium
+F012,DBMS,SQL,"The HAVING clause is used to filter groups after aggregation, whereas the WHERE clause filters rows before grouping.",Medium
+F013,DBMS,SQL,"In SQL, DELETE is a DML command that can use a WHERE clause, whereas TRUNCATE is a DDL command that removes all rows from a table.",Medium
+F014,DBMS,SQL,An INNER JOIN returns only the rows that have matching values in both tables.,Easy
+F015,DBMS,Indexing,"A clustered index determines the physical order of data in a table, so a table can have only one clustered index.",Medium
+F016,Operating Systems,Process Management,"A process is a program in execution, whereas a program is a passive set of instructions stored on disk.",Easy
+F017,Operating Systems,Process Management,"A Process Control Block (PCB) stores information about a process such as its state, program counter and CPU registers.",Medium
+F018,Operating Systems,Process Management,A context switch is the act of saving the state of the running process and loading the state of another process on the CPU.,Medium
+F019,Operating Systems,Process Management,"The five states of a process in the classic model are New, Ready, Running, Waiting and Terminated.",Easy
+F020,Operating Systems,CPU Scheduling,Round Robin scheduling assigns each process a fixed time quantum and cycles through the ready queue.,Easy
+F021,Operating Systems,CPU Scheduling,Shortest Job First (SJF) scheduling gives the minimum average waiting time for a given set of processes.,Hard
+F022,Operating Systems,CPU Scheduling,"Starvation in priority scheduling can be reduced by aging, which gradually increases the priority of waiting processes.",Medium
+F023,Operating Systems,Deadlock,"Deadlock can occur only if four conditions hold together: mutual exclusion, hold and wait, no preemption and circular wait.",Medium
+F024,Operating Systems,Deadlock,The Banker's algorithm is used for deadlock avoidance by checking whether granting a request leaves the system in a safe state.,Hard
+F025,Operating Systems,Memory Management,Paging divides physical memory into fixed-size blocks called frames and logical memory into blocks of the same size called pages.,Medium
+F026,Operating Systems,Memory Management,Thrashing occurs when a system spends more time swapping pages in and out of memory than executing processes.,Medium
+F027,Operating Systems,Memory Management,The Least Recently Used (LRU) page replacement algorithm replaces the page that has not been used for the longest period of time.,Medium
+F028,Operating Systems,Memory Management,"Belady's anomaly is the situation in which increasing the number of page frames increases the number of page faults, and it can occur with FIFO page replacement.",Hard
+F029,Operating Systems,Synchronization,A semaphore is a synchronization variable that is accessed only through the atomic operations wait (P) and signal (V).,Medium
+F030,Operating Systems,Synchronization,A mutex is a locking mechanism that allows only one thread at a time to access a critical section.,Easy
+F031,Computer Networks,Network Models,"The OSI model has seven layers: Physical, Data Link, Network, Transport, Session, Presentation and Application.",Easy
+F032,Computer Networks,Network Models,The Network layer of the OSI model is responsible for logical addressing and routing of packets.,Easy
+F033,Computer Networks,Network Models,"The TCP/IP model is commonly described as having four layers: Network Access, Internet, Transport and Application.",Medium
+F034,Computer Networks,Protocols,"TCP is a connection-oriented protocol that provides reliable, ordered delivery of data using a three-way handshake.",Easy
+F035,Computer Networks,Protocols,UDP is a connectionless protocol that does not guarantee delivery or ordering of packets.,Easy
+F036,Computer Networks,Protocols,"The three-way handshake in TCP uses the segments SYN, SYN-ACK and ACK to establish a connection.",Medium
+F037,Computer Networks,Protocols,DNS translates human-readable domain names into IP addresses.,Easy
+F038,Computer Networks,Protocols,"HTTPS uses TLS to encrypt data exchanged between a client and a web server, and it uses port 443 by default.",Medium
+F039,Computer Networks,Addressing,"An IPv4 address is 32 bits long, whereas an IPv6 address is 128 bits long.",Easy
+F040,Computer Networks,Addressing,A MAC address is a 48-bit hardware address assigned to a network interface card.,Easy
+F041,Computer Networks,Addressing,A subnet mask of 255.255.255.0 is equivalent to the prefix length /24.,Medium
+F042,Computer Networks,Addressing,Class C IPv4 addresses have a first-octet value in the range 192 to 223.,Medium
+F043,Computer Networks,Routing and Devices,"A router forwards packets between different networks using IP addresses, whereas a switch forwards frames within a network using MAC addresses.",Medium
+F044,Computer Networks,Routing and Devices,The Address Resolution Protocol (ARP) maps an IP address to a MAC address on a local network.,Medium
+F045,Computer Networks,Routing and Devices,The Open Shortest Path First (OSPF) protocol is a link-state routing protocol that uses Dijkstra's algorithm to compute shortest paths.,Hard
+F046,Python Programming,Basics,"In Python, a list is mutable, whereas a tuple is immutable.",Easy
+F047,Python Programming,Basics,"A dictionary in Python stores data as key-value pairs, and its keys must be hashable.",Easy
+F048,Python Programming,Basics,A Python set is an unordered collection of unique elements.,Easy
+F049,Python Programming,Basics,"The len() function returns the number of items in a container such as a list, string or dictionary.",Easy
+F050,Python Programming,Basics,Python uses indentation to define blocks of code instead of curly braces.,Easy
+F051,Python Programming,Basics,A list comprehension provides a concise way to create a new list by applying an expression to each item of an iterable.,Medium
+F052,Python Programming,Functions,The keyword def is used to define a function in Python.,Easy
+F053,Python Programming,Functions,A lambda function in Python is an anonymous function that is limited to a single expression.,Medium
+F054,Python Programming,Functions,A generator function uses the yield keyword to produce values one at a time without storing the entire sequence in memory.,Hard
+F055,Python Programming,Functions,A decorator in Python is a function that takes another function and extends its behaviour without modifying its source code.,Hard
+F056,Python Programming,OOP and Exceptions,The __init__ method in a Python class is called automatically when a new object of the class is created.,Medium
+F057,Python Programming,OOP and Exceptions,"In Python, the self parameter in an instance method refers to the object on which the method is called.",Medium
+F058,Python Programming,OOP and Exceptions,The try-except block in Python is used to handle exceptions raised at runtime.,Easy
+F059,Python Programming,OOP and Exceptions,"In Python, the is operator checks whether two variables refer to the same object, whereas the == operator checks whether their values are equal.",Medium
+F060,Python Programming,OOP and Exceptions,The Global Interpreter Lock (GIL) in CPython allows only one thread to execute Python bytecode at a time.,Hard
+F061,Data Structures,Stacks and Queues,A stack follows the Last In First Out (LIFO) principle.,Easy
+F062,Data Structures,Stacks and Queues,A queue follows the First In First Out (FIFO) principle.,Easy
+F063,Data Structures,Stacks and Queues,A circular queue connects the last position back to the first position so that empty space can be reused.,Medium
+F064,Data Structures,Arrays and Linked Lists,"Accessing an element of an array by its index takes constant time, O(1).",Easy
+F065,Data Structures,Arrays and Linked Lists,A singly linked list node contains data and a pointer to the next node.,Easy
+F066,Data Structures,Trees and Graphs,"In a binary search tree, the inorder traversal visits the nodes in ascending order of their keys.",Medium
+F067,Data Structures,Trees and Graphs,"The maximum number of nodes in a binary tree of height h, with the root at height 0, is 2^(h+1) - 1.",Hard
+F068,Data Structures,Trees and Graphs,Breadth First Search (BFS) uses a queue to traverse a graph level by level.,Medium
+F069,Data Structures,Trees and Graphs,Depth First Search (DFS) can be implemented using a stack or recursion.,Medium
+F070,Data Structures,Searching and Sorting,Binary search requires the array to be sorted and has a time complexity of O(log n).,Medium
+F071,Data Structures,Searching and Sorting,Merge sort has a worst-case time complexity of O(n log n) and requires additional space proportional to n.,Medium
+F072,Data Structures,Searching and Sorting,"Quick sort has a worst-case time complexity of O(n^2), which occurs when the pivot is always the smallest or largest element.",Hard
+F073,Data Structures,Hashing and Heaps,A hash table uses a hash function to map keys to array indices and handles collisions using techniques such as chaining or open addressing.,Medium
+F074,Data Structures,Hashing and Heaps,A min-heap is a complete binary tree in which every parent node is less than or equal to its children.,Medium
+F075,Data Structures,Hashing and Heaps,Inserting an element into a binary heap or deleting its root takes O(log n) time.,Hard
+F076,Artificial Intelligence,Machine Learning,"Supervised learning trains a model on labelled data, where each input has a known output.",Easy
+F077,Artificial Intelligence,Machine Learning,"Unsupervised learning finds patterns in data that has no labels, as in clustering.",Easy
+F078,Artificial Intelligence,Machine Learning,"Overfitting occurs when a model learns the training data too well, including its noise, and performs poorly on unseen data.",Medium
+F079,Artificial Intelligence,Machine Learning,K-means is a clustering algorithm that partitions data into k groups by assigning each point to the nearest cluster centroid.,Medium
+F080,Artificial Intelligence,Machine Learning,Accuracy is the ratio of correctly predicted samples to the total number of samples.,Easy
+F081,Artificial Intelligence,Machine Learning,Precision is the ratio of true positives to the sum of true positives and false positives.,Medium
+F082,Artificial Intelligence,Neural Networks,"An artificial neuron computes a weighted sum of its inputs, adds a bias and passes the result through an activation function.",Medium
+F083,Artificial Intelligence,Neural Networks,The ReLU activation function outputs zero for negative inputs and returns the input itself for positive inputs.,Easy
+F084,Artificial Intelligence,Neural Networks,Backpropagation computes the gradient of the loss with respect to the weights so that gradient descent can update them.,Hard
+F085,Artificial Intelligence,Neural Networks,A Convolutional Neural Network (CNN) is mainly used for processing grid-like data such as images.,Medium
+F086,Artificial Intelligence,Neural Networks,"The vanishing gradient problem occurs when gradients become extremely small in the early layers of a deep network, slowing or stopping learning.",Hard
+F087,Artificial Intelligence,Generative AI,A large language model (LLM) is a neural network trained on large amounts of text to predict and generate language.,Easy
+F088,Artificial Intelligence,Generative AI,The Transformer architecture relies on the self-attention mechanism to weigh the importance of different words in a sequence.,Hard
+F089,Artificial Intelligence,Generative AI,Tokenization is the process of splitting text into smaller units called tokens before it is processed by a language model.,Medium
+F090,Artificial Intelligence,Generative AI,Prompt engineering is the practice of designing inputs to guide a generative AI model toward the desired output.,Easy
+F091,Electronics,Diodes,A p-n junction diode allows current to flow easily in forward bias and blocks it in reverse bias.,Easy
+F092,Electronics,Diodes,A Zener diode is designed to operate in the reverse breakdown region and is commonly used as a voltage regulator.,Medium
+F093,Electronics,Diodes,The depletion region of a p-n junction is the region near the junction that has no free charge carriers.,Medium
+F094,Electronics,Diodes,A bridge rectifier uses four diodes to convert AC into pulsating DC.,Easy
+F095,Electronics,Transistors,"In a BJT, the three terminals are the emitter, base and collector.",Easy
+F096,Electronics,Transistors,"For a BJT to operate as an amplifier, the base-emitter junction must be forward biased and the base-collector junction must be reverse biased.",Medium
+F097,Electronics,Transistors,"A MOSFET is a voltage-controlled device, whereas a BJT is a current-controlled device.",Medium
+F098,Electronics,Operational Amplifiers,An ideal operational amplifier has infinite input impedance and zero output impedance.,Medium
+F099,Electronics,Operational Amplifiers,"In an inverting amplifier using an op-amp, the voltage gain is equal to minus Rf divided by Rin.",Hard
+F100,Electronics,Digital Electronics,A NAND gate is called a universal gate because any logic function can be implemented using only NAND gates.,Easy
+F101,Electronics,Digital Electronics,A half adder adds two single-bit inputs and produces a sum and a carry output.,Easy
+F102,Electronics,Digital Electronics,A D flip-flop transfers the value at its D input to its output on the active edge of the clock.,Medium
+F103,Electronics,Digital Electronics,A multiplexer selects one of several input signals and forwards it to a single output line based on the select lines.,Medium
+F104,Electronics,Signals,The Nyquist sampling theorem states that a signal must be sampled at a rate of at least twice its highest frequency component to be reconstructed without aliasing.,Hard
+F105,Electronics,Digital Electronics,"A 4-bit binary counter can count through 16 distinct states, from 0000 to 1111.",Medium

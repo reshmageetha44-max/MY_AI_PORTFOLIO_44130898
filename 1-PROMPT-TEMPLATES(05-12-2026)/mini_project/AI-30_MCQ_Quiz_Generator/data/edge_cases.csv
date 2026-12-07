@@ -1,0 +1,7 @@
+fact_id,subject,topic,fact,difficulty
+E001,Computer Networks,Protocols,TCP is reliable.,Easy
+E002,Computer Networks,Protocols,TCP is a connection-oriented protocol that provides reliable delivery of data.,Easy
+E003,Computer Networks,Protocols,TCP is a connectionless protocol that does not guarantee delivery of data.,Easy
+E004,Data Structures,Stacks and Queues,A stack follows the Last In First Out (LIFO) principle.,Easy
+E005,Data Structures,Stacks and Queues,A stack follows the First In First Out (FIFO) principle.,Easy
+E006,Electronics,Digital Electronics,A NAND gate is a universal gate.,Easy

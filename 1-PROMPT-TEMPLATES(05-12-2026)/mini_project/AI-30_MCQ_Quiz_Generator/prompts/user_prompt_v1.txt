@@ -1,0 +1,6 @@
+Subject: {subject}
+Topic: {topic}
+Difficulty: {difficulty}
+Fact: {fact}
+
+Write one MCQ for this fact.

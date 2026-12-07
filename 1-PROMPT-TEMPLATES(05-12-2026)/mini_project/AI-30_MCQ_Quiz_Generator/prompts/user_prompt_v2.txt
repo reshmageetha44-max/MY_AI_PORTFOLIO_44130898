@@ -1,0 +1,8 @@
+Subject: {subject}
+Topic: {topic}
+Difficulty: {difficulty}
+Fact: {fact}
+
+Write one MCQ for this fact.
+
+Distractor guidance (the only change from v1): every wrong option must be of the same type and similar length as the correct option, and must be a realistic mistake a student could make on this topic (for example a related concept, a swapped term or a wrong number). Do not make a wrong option a joke, an unrelated word, or a negation of the correct option.
